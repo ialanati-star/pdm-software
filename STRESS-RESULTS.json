@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "clients": 25,
+  "rounds": 10,
+  "measuredJsonRequests": 801,
+  "elapsedSeconds": 10.69,
+  "p50Ms": 27.7,
+  "p95Ms": 39,
+  "maxMs": 6806.1,
+  "checks": [
+    "concurrent HTTP logins through one proxy address",
+    "concurrent snapshots/history/combined graph",
+    "unique 1 MB uploads per client",
+    "single winner checkout race",
+    "concurrent independent check-ins",
+    "1 MB downloads hash verified per client",
+    "no remaining locks",
+    "Git fsck"
+  ],
+  "limits": "Same-machine loopback; synthetic CAD; excludes native previews, real network interruption and multi-machine SOLIDWORKS."
+}
